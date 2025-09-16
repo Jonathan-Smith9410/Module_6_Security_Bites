@@ -1,4 +1,5 @@
-from flask import Flask, session, request, escape
+from flask import Flask, session, request
+from markupsafe import escape 
 
 app = Flask(__name__)
 
