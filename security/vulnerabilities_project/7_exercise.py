@@ -65,3 +65,12 @@ def delete_messages():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
+    # My answers: 
+    # 1. Debugger is active
+    # 2. Can submit directly using URL http://127.0.0.1:5000/submit?username=ghg&email=hgshg&message=hgg
+    # 3. Open to XSS injection (Add <script>alert("I am an attacker!")</script> to message)
+    # 4. All message are open to anyone with the URL
+    # 5. Not using HTTPS
+    # 6. Email available via Inspect Element in Chrome
+    # 7. Route to delete is tstill open, someone could use Postman to send a DELETE command

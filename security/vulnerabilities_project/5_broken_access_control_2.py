@@ -42,3 +42,5 @@ def show_user(id):
 
 if __name__ == '__main__':
     app.run()
+
+#  Can append /users/12 to URL and get ID for Alice. Same for other users

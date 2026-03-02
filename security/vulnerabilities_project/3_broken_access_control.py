@@ -45,3 +45,5 @@ def people_list():
 
 if __name__ == '__main__':
     app.run()
+
+# MY ANSWER - Accessible user list for unauthorised person

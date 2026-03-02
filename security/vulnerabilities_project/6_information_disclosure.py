@@ -36,3 +36,5 @@ def submit():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
+    # My answer Debug mode is enabled, which allows an attacker access to data relating to the app

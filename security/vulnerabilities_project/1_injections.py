@@ -28,3 +28,5 @@ def submit():
 
 if __name__ == '__main__':
     app.run()
+
+    # MY ANSWERS - Cross-site scripting attack (no sanitisation, can run Javascript in the target browser)

@@ -36,3 +36,5 @@ def submit():
 
 if __name__ == '__main__':
     app.run()
+
+# MY Answer - input is sanitised by formatting entirely as text

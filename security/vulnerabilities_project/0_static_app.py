@@ -16,3 +16,5 @@ def index():
 
 if __name__ == '__main__':
     app.run()
+
+# MY ANSWER - Not using HTTPS, no Flask secret_key cnfigured - default key is weak.
