@@ -9,7 +9,7 @@ the libraries or frameworks, and the infrastructure you deploy your application 
 
 ## Setup
 
-First do this:
+First create a venv for this repo and install the requirements, you still have the foundations materials if you need a reminder:
 
 ```
 pip3 install -r requirements.txt
